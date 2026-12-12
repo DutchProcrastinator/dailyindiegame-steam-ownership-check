@@ -4,8 +4,8 @@
 // @version      1.0
 // @description  Marks every Steam store link on DailyIndieGame with a green check (owned) or red cross (not owned)
 // @license      GPL-3.0-or-later
-// @updateURL    https://raw.githubusercontent.com/DutchProcrastinator/dailyindiegame-steam-ownership-check/main/dailyindieggame-steam-ownership-check.users.js
-// @downloadURL  https://raw.githubusercontent.com/DutchProcrastinator/dailyindiegame-steam-ownership-check/main/dailyindieggame-steam-ownership-check.users.js
+// @updateURL    https://raw.githubusercontent.com/DutchProcrastinator/dailyindiegame-steam-ownership-check/main/dailyindieggame-steam-ownership-check..user.js
+// @downloadURL  https://raw.githubusercontent.com/DutchProcrastinator/dailyindiegame-steam-ownership-check/main/dailyindieggame-steam-ownership-check..user.js
 // @match        *://dailyindiegame.com/*
 // @match        *://www.dailyindiegame.com/*
 // @grant        GM_xmlhttpRequest
