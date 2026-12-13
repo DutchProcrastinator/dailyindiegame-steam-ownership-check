@@ -15,7 +15,7 @@ The owned-apps list comes from Steam's `dynamicstore/userdata` endpoint, using y
 ## Installation
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/).
-2. Open `dailyindieggame-steam-ownership-check..user.js` from this repository and install it.
+2. Open `dailyindiegame-steam-ownership-check.user.js` from this repository and install it.
 3. Log in to [store.steampowered.com](https://store.steampowered.com/) in the same browser.
 
 The script updates itself through `@updateURL`.
