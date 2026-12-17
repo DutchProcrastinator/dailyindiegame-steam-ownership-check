@@ -22,4 +22,4 @@ The script updates itself through `@updateURL`.
 
 ## License
 
-GPL-3.0
+GPL-3.0-or-later
