@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         DailyIndieGame - Steam ownership check
 // @namespace    https://dailyindiegame.com/
-// @version      1.0.3
-// @icon         https://dailyindiegame.com/dig2-images/site-logo.png
+// @version      1.0.4
+// @icon         https://raw.githubusercontent.com/DutchProcrastinator/dailyindiegame-steam-ownership-check/main/icon.png
 // @description  Marks every Steam store link on DailyIndieGame with a green check (owned) or red cross (not owned)
 // @license      GPL-3.0-or-later
 // @updateURL    https://raw.githubusercontent.com/DutchProcrastinator/dailyindiegame-steam-ownership-check/main/dailyindiegame-steam-ownership-check.user.js
